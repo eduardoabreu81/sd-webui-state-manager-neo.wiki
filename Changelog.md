@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-state-manager-neo/releases).
 
+## v0.0.5 - Runs On reForge
+
+- **Works on reForge** - Save Config, Apply Config, Undo, History and Startup Config now work on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), including dropdowns, the Hires fix and Refiner sections and img2img settings applied before the img2img tab is opened
+- **The panel shows up on the right tab** - on reForge it no longer appears under img2img while you are on txt2img (reForge names that tab "txt2media")
+- **Tidy tab row** - the Configs, History and Settings tabs stay on one row on Gradio 6
+- Forge Neo works as before
+
 ## v0.0.4 - Size, Hires and Distilled CFG on Forge Neo 2.31
 
 - **Width and height are saved and restored again** on Forge Neo 2.31, which leaves them, the hires controls and Distilled CFG out of its own list of settings
