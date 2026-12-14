@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-state-manager-neo/releases).
 
+## v0.0.6 - Steps, CFG And Size On Forge Neo
+
+- **Steps, CFG, Shift, sampler, schedule type, width and height are saved again on Forge Neo** - current Forge Neo leaves these controls out of the settings State Manager reads, so on a fresh install (or a clean `ui-config.json`) configs were saved and applied without them. Shift (Distilled CFG on Flux) is kept per tab and for the Hires fix. Hires steps, Hires CFG, Hires resize, Hires sampler and Hires schedule type come back too
+- **Configs you saved before keep working as they did** - applying one of them leaves steps, CFG and size as they are, since it never recorded them; save it again to include them
+
 ## v0.0.5 - Runs On reForge
 
 - **Works on reForge** - Save Config, Apply Config, Undo, History and Startup Config now work on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), including dropdowns, the Hires fix and Refiner sections and img2img settings applied before the img2img tab is opened
