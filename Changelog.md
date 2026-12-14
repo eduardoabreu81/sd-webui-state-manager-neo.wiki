@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-state-manager-neo/releases).
 
+## v0.0.7 - Startup Config That Sticks
+
+- **The startup config stays applied on Forge Neo** - Forge Neo applies its UI preset when the page loads, a moment after State Manager has applied the startup config, and sampler, schedule type, steps and CFG went back to the preset's. For a few seconds after it is applied, a field the WebUI changes on its own is set again; Undo still goes back to the screen before the startup config
+- Nothing changes once you click or type on the page, and nothing changes on reForge, which does not reapply a preset at load
+
 ## v0.0.6 - Steps, CFG And Size On Forge Neo
 
 - **Steps, CFG, Shift, sampler, schedule type, width and height are saved again on Forge Neo** - current Forge Neo leaves these controls out of the settings State Manager reads, so on a fresh install (or a clean `ui-config.json`) configs were saved and applied without them. Shift (Distilled CFG on Flux) is kept per tab and for the Hires fix. Hires steps, Hires CFG, Hires resize, Hires sampler and Hires schedule type come back too
